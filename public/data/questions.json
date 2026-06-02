@@ -1,0 +1,1202 @@
+[
+  {
+    "id": 1,
+    "level": 1,
+    "text": "What is the capital of France?",
+    "options": [
+      "London",
+      "Berlin",
+      "Paris",
+      "Madrid"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 2,
+    "level": 1,
+    "text": "Which planet is known as the Red Planet?",
+    "options": [
+      "Venus",
+      "Mars",
+      "Jupiter",
+      "Saturn"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 3,
+    "level": 1,
+    "text": "What is the largest ocean on Earth?",
+    "options": [
+      "Atlantic Ocean",
+      "Indian Ocean",
+      "Arctic Ocean",
+      "Pacific Ocean"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 4,
+    "level": 1,
+    "text": "Who wrote 'Romeo and Juliet'?",
+    "options": [
+      "Jane Austen",
+      "William Shakespeare",
+      "Mark Twain",
+      "Charles Dickens"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 5,
+    "level": 1,
+    "text": "What is the chemical symbol for Gold?",
+    "options": [
+      "Go",
+      "Gd",
+      "Au",
+      "Ag"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 6,
+    "level": 1,
+    "text": "Which country is home to the Great Wall?",
+    "options": [
+      "India",
+      "Japan",
+      "China",
+      "Vietnam"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 7,
+    "level": 1,
+    "text": "What is the smallest prime number?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "5"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 8,
+    "level": 1,
+    "text": "In which year did the Titanic sink?",
+    "options": [
+      "1912",
+      "1920",
+      "1898",
+      "1905"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 9,
+    "level": 1,
+    "text": "What is the most spoken language in the world by number of native speakers?",
+    "options": [
+      "English",
+      "Spanish",
+      "Mandarin Chinese",
+      "Hindi"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 10,
+    "level": 1,
+    "text": "Which element has the atomic number 1?",
+    "options": [
+      "Helium",
+      "Hydrogen",
+      "Lithium",
+      "Beryllium"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 11,
+    "level": 2,
+    "text": "What is the capital of Japan?",
+    "options": [
+      "Osaka",
+      "Tokyo",
+      "Kyoto",
+      "Yokohama"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 12,
+    "level": 2,
+    "text": "Which country is the most populous?",
+    "options": [
+      "India",
+      "United States",
+      "Indonesia",
+      "Pakistan"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 13,
+    "level": 2,
+    "text": "What is the capital of Australia?",
+    "options": [
+      "Sydney",
+      "Melbourne",
+      "Canberra",
+      "Brisbane"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 14,
+    "level": 2,
+    "text": "Which is the largest desert in the world?",
+    "options": [
+      "Sahara",
+      "Arabian",
+      "Gobi",
+      "Antarctic"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 15,
+    "level": 2,
+    "text": "What is the capital of Brazil?",
+    "options": [
+      "Rio de Janeiro",
+      "Brasília",
+      "Salvador",
+      "São Paulo"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 16,
+    "level": 2,
+    "text": "Which mountain is the highest in the world?",
+    "options": [
+      "K2",
+      "Mount Everest",
+      "Kangchenjunga",
+      "Lhotse"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 17,
+    "level": 2,
+    "text": "What is the capital of Egypt?",
+    "options": [
+      "Alexandria",
+      "Giza",
+      "Cairo",
+      "Luxor"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 18,
+    "level": 2,
+    "text": "Which is the longest river in Africa?",
+    "options": [
+      "Congo",
+      "Nile",
+      "Niger",
+      "Zambezi"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 19,
+    "level": 2,
+    "text": "What is the capital of Canada?",
+    "options": [
+      "Toronto",
+      "Vancouver",
+      "Ottawa",
+      "Montreal"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 20,
+    "level": 2,
+    "text": "Which country has the most islands?",
+    "options": [
+      "Indonesia",
+      "Philippines",
+      "Sweden",
+      "Norway"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 21,
+    "level": 3,
+    "text": "What is the speed of light?",
+    "options": [
+      "300,000 km/s",
+      "150,000 km/s",
+      "500,000 km/s",
+      "100,000 km/s"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 22,
+    "level": 3,
+    "text": "How many bones does an adult human have?",
+    "options": [
+      "186",
+      "206",
+      "226",
+      "246"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 23,
+    "level": 3,
+    "text": "What is the most abundant gas in Earth's atmosphere?",
+    "options": [
+      "Oxygen",
+      "Carbon Dioxide",
+      "Nitrogen",
+      "Argon"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 24,
+    "level": 3,
+    "text": "What is the boiling point of water?",
+    "options": [
+      "90°C",
+      "100°C",
+      "110°C",
+      "120°C"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 25,
+    "level": 3,
+    "text": "Which planet has the most moons?",
+    "options": [
+      "Saturn",
+      "Jupiter",
+      "Uranus",
+      "Neptune"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 26,
+    "level": 3,
+    "text": "What is the chemical symbol for Silver?",
+    "options": [
+      "Si",
+      "Se",
+      "Ag",
+      "S"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 27,
+    "level": 3,
+    "text": "How many chambers does a human heart have?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 28,
+    "level": 3,
+    "text": "What is the process by which plants make their food?",
+    "options": [
+      "Respiration",
+      "Photosynthesis",
+      "Fermentation",
+      "Digestion"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 29,
+    "level": 3,
+    "text": "How many chromosomes do humans have?",
+    "options": [
+      "23",
+      "46",
+      "48",
+      "50"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 30,
+    "level": 3,
+    "text": "What does DNA stand for?",
+    "options": [
+      "Deoxyribonucleic Acid",
+      "Deoxynucleic Acid",
+      "Diribonucleic Acid",
+      "Deoxynuclear Acid"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 31,
+    "level": 4,
+    "text": "In which year did World War II end?",
+    "options": [
+      "1943",
+      "1944",
+      "1945",
+      "1946"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 32,
+    "level": 4,
+    "text": "Who was the first President of the United States?",
+    "options": [
+      "Thomas Jefferson",
+      "George Washington",
+      "John Adams",
+      "Benjamin Franklin"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 33,
+    "level": 4,
+    "text": "In which year did the Berlin Wall fall?",
+    "options": [
+      "1987",
+      "1988",
+      "1989",
+      "1990"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 34,
+    "level": 4,
+    "text": "Who was the first person to walk on the moon?",
+    "options": [
+      "Buzz Aldrin",
+      "Neil Armstrong",
+      "John Glenn",
+      "Alan Bean"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 35,
+    "level": 4,
+    "text": "In which year did the Magna Carta signed?",
+    "options": [
+      "1115",
+      "1215",
+      "1315",
+      "1415"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 36,
+    "level": 4,
+    "text": "Who invented the printing press?",
+    "options": [
+      "Leonardo da Vinci",
+      "Johannes Gutenberg",
+      "Nicolaus Copernicus",
+      "Galileo Galilei"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 37,
+    "level": 4,
+    "text": "In which year did Christopher Columbus discover America?",
+    "options": [
+      "1490",
+      "1491",
+      "1492",
+      "1493"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 38,
+    "level": 4,
+    "text": "Who was the leader of Soviet Union during Cold War?",
+    "options": [
+      "Nikita Khrushchev",
+      "Leonid Brezhnev",
+      "Joseph Stalin",
+      "Vladimir Lenin"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 39,
+    "level": 4,
+    "text": "In which year did India gain independence?",
+    "options": [
+      "1945",
+      "1946",
+      "1947",
+      "1948"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 40,
+    "level": 4,
+    "text": "Who was the first Holy Roman Emperor?",
+    "options": [
+      "Otto I",
+      "Charlemagne",
+      "Frederick Barbarossa",
+      "Charles V"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 41,
+    "level": 5,
+    "text": "Who wrote 'Pride and Prejudice'?",
+    "options": [
+      "Charlotte Brontë",
+      "Jane Austen",
+      "Emily Dickinson",
+      "George Eliot"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 42,
+    "level": 5,
+    "text": "Who wrote '1984'?",
+    "options": [
+      "Aldous Huxley",
+      "George Orwell",
+      "Ray Bradbury",
+      "Isaac Asimov"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 43,
+    "level": 5,
+    "text": "Who is the author of 'Harry Potter'?",
+    "options": [
+      "Stephenie Meyer",
+      "J.R.R. Tolkien",
+      "J.K. Rowling",
+      "C.S. Lewis"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 44,
+    "level": 5,
+    "text": "Who wrote 'The Great Gatsby'?",
+    "options": [
+      "Ernest Hemingway",
+      "F. Scott Fitzgerald",
+      "John Steinbeck",
+      "Mark Twain"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 45,
+    "level": 5,
+    "text": "Who wrote 'To Kill a Mockingbird'?",
+    "options": [
+      "Truman Capote",
+      "Carson McCullers",
+      "Harper Lee",
+      "Flannery O'Connor"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 46,
+    "level": 5,
+    "text": "Who is the author of 'The Hobbit'?",
+    "options": [
+      "C.S. Lewis",
+      "J.R.R. Tolkien",
+      "George R.R. Martin",
+      "J.K. Rowling"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 47,
+    "level": 5,
+    "text": "Who wrote 'Moby Dick'?",
+    "options": [
+      "Nathaniel Hawthorne",
+      "Herman Melville",
+      "Henry David Thoreau",
+      "Ralph Waldo Emerson"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 48,
+    "level": 5,
+    "text": "Who is the author of 'War and Peace'?",
+    "options": [
+      "Fyodor Dostoevsky",
+      "Leo Tolstoy",
+      "Anton Chekhov",
+      "Ivan Turgenev"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 49,
+    "level": 5,
+    "text": "Who wrote 'The Catcher in the Rye'?",
+    "options": [
+      "Norman Mailer",
+      "Joseph Heller",
+      "J.D. Salinger",
+      "Kurt Vonnegut"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 50,
+    "level": 5,
+    "text": "Who is the author of 'Jane Eyre'?",
+    "options": [
+      "Mary Shelley",
+      "Charlotte Brontë",
+      "Jane Austen",
+      "George Eliot"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 51,
+    "level": 6,
+    "text": "What is 15 × 12?",
+    "options": [
+      "160",
+      "170",
+      "180",
+      "190"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 52,
+    "level": 6,
+    "text": "What is the square root of 144?",
+    "options": [
+      "10",
+      "11",
+      "12",
+      "13"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 53,
+    "level": 6,
+    "text": "What is 25% of 200?",
+    "options": [
+      "40",
+      "50",
+      "60",
+      "70"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 54,
+    "level": 6,
+    "text": "What is the value of π (pi) approximately?",
+    "options": [
+      "2.14",
+      "3.14",
+      "4.14",
+      "5.14"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 55,
+    "level": 6,
+    "text": "How many sides does a hexagon have?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 56,
+    "level": 6,
+    "text": "What is the sum of angles in a triangle?",
+    "options": [
+      "90°",
+      "180°",
+      "270°",
+      "360°"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 57,
+    "level": 6,
+    "text": "What is 10² (10 squared)?",
+    "options": [
+      "50",
+      "100",
+      "150",
+      "200"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 58,
+    "level": 6,
+    "text": "What is the Roman numeral for 50?",
+    "options": [
+      "XL",
+      "L",
+      "LX",
+      "C"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 59,
+    "level": 6,
+    "text": "What is 7 × 8?",
+    "options": [
+      "54",
+      "56",
+      "58",
+      "60"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 60,
+    "level": 6,
+    "text": "How many prime numbers are between 1 and 20?",
+    "options": [
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 61,
+    "level": 7,
+    "text": "Who is considered the father of computers?",
+    "options": [
+      "Alan Turing",
+      "Charles Babbage",
+      "John von Neumann",
+      "Claude Shannon"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 62,
+    "level": 7,
+    "text": "In which year was the internet made public?",
+    "options": [
+      "1989",
+      "1991",
+      "1993",
+      "1995"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 63,
+    "level": 7,
+    "text": "Who invented the World Wide Web?",
+    "options": [
+      "Steve Jobs",
+      "Bill Gates",
+      "Tim Berners-Lee",
+      "Larry Page"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 64,
+    "level": 7,
+    "text": "What does AI stand for?",
+    "options": [
+      "Artificial Integration",
+      "Artificial Intelligence",
+      "Advanced Integration",
+      "Advanced Intelligence"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 65,
+    "level": 7,
+    "text": "Who founded Microsoft?",
+    "options": [
+      "Steve Jobs",
+      "Bill Gates",
+      "Mark Zuckerberg",
+      "Elon Musk"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 66,
+    "level": 7,
+    "text": "In which year was the first iPhone released?",
+    "options": [
+      "2005",
+      "2006",
+      "2007",
+      "2008"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 67,
+    "level": 7,
+    "text": "Who founded Google?",
+    "options": [
+      "Larry Page and Sergey Brin",
+      "Steve Jobs and Bill Gates",
+      "Mark Zuckerberg and Chris Hughes",
+      "Jack Dorsey and Noah Glass"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 68,
+    "level": 7,
+    "text": "What does HTML stand for?",
+    "options": [
+      "Hyper Text Markup Language",
+      "High Tech Modern Language",
+      "Home Tool Markup Language",
+      "Hyperlinks and Text Markup Language"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 69,
+    "level": 7,
+    "text": "In which year was Facebook founded?",
+    "options": [
+      "2002",
+      "2003",
+      "2004",
+      "2005"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 70,
+    "level": 7,
+    "text": "What does CPU stand for?",
+    "options": [
+      "Central Processing Unit",
+      "Central Processor Utility",
+      "Central Programming Utility",
+      "Computer Processing Unit"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 71,
+    "level": 8,
+    "text": "How many players are on a football team?",
+    "options": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 72,
+    "level": 8,
+    "text": "How many points is a touchdown in American football?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 73,
+    "level": 8,
+    "text": "How many players are on a basketball team on the court?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 74,
+    "level": 8,
+    "text": "How many innings are in a baseball game?",
+    "options": [
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 75,
+    "level": 8,
+    "text": "What is the maximum score in a single frame of bowling?",
+    "options": [
+      "100",
+      "150",
+      "300",
+      "350"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 76,
+    "level": 8,
+    "text": "How many holes are there in a standard golf course?",
+    "options": [
+      "9",
+      "12",
+      "18",
+      "21"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 77,
+    "level": 8,
+    "text": "How many sets does a tennis match typically consist of?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 78,
+    "level": 8,
+    "text": "What is the standard height of a basketball hoop?",
+    "options": [
+      "8 feet",
+      "9 feet",
+      "10 feet",
+      "11 feet"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 79,
+    "level": 8,
+    "text": "How many players are on a cricket team?",
+    "options": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 80,
+    "level": 8,
+    "text": "What is the length of an Olympic swimming pool?",
+    "options": [
+      "25 meters",
+      "50 meters",
+      "75 meters",
+      "100 meters"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 81,
+    "level": 9,
+    "text": "Who painted the Mona Lisa?",
+    "options": [
+      "Michelangelo",
+      "Leonardo da Vinci",
+      "Raphael",
+      "Donatello"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 82,
+    "level": 9,
+    "text": "Who sculpted the statue of David?",
+    "options": [
+      "Leonardo da Vinci",
+      "Michelangelo",
+      "Bernini",
+      "Donatello"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 83,
+    "level": 9,
+    "text": "In which year was the Eiffel Tower built?",
+    "options": [
+      "1887",
+      "1889",
+      "1891",
+      "1893"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 84,
+    "level": 9,
+    "text": "Who composed 'The Four Seasons'?",
+    "options": [
+      "Johann Sebastian Bach",
+      "Wolfgang Amadeus Mozart",
+      "Antonio Vivaldi",
+      "Ludwig van Beethoven"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 85,
+    "level": 9,
+    "text": "Which city is known as the City of Light?",
+    "options": [
+      "Venice",
+      "Paris",
+      "Amsterdam",
+      "Barcelona"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 86,
+    "level": 9,
+    "text": "Who painted the ceiling of the Sistine Chapel?",
+    "options": [
+      "Leonardo da Vinci",
+      "Michelangelo",
+      "Raphael",
+      "Caravaggio"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 87,
+    "level": 9,
+    "text": "What is the largest art museum in the world?",
+    "options": [
+      "British Museum",
+      "Metropolitan Museum of Art",
+      "Louvre",
+      "Vatican Museums"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 88,
+    "level": 9,
+    "text": "Who is famous for painting sunflowers?",
+    "options": [
+      "Claude Monet",
+      "Vincent van Gogh",
+      "Pablo Picasso",
+      "Salvador Dalí"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 89,
+    "level": 9,
+    "text": "Which modern artist is known for cubism?",
+    "options": [
+      "Henri Matisse",
+      "Pablo Picasso",
+      "Salvador Dalí",
+      "Joan Miró"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 90,
+    "level": 9,
+    "text": "In which country was the Renaissance primarily centered?",
+    "options": [
+      "France",
+      "Spain",
+      "Italy",
+      "Germany"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 91,
+    "level": 10,
+    "text": "What is the smallest country in the world by area?",
+    "options": [
+      "Monaco",
+      "Liechtenstein",
+      "Vatican City",
+      "San Marino"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 92,
+    "level": 10,
+    "text": "How many continents are there?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 93,
+    "level": 10,
+    "text": "What is the currency of Switzerland?",
+    "options": [
+      "Euro",
+      "Swiss Franc",
+      "Swiss Crown",
+      "Swiss Pound"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 94,
+    "level": 10,
+    "text": "Who was the first person to reach the South Pole?",
+    "options": [
+      "Robert Falcon Scott",
+      "Roald Amundsen",
+      "Ernest Shackleton",
+      "Richard Byrd"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 95,
+    "level": 10,
+    "text": "What is the national bird of the United States?",
+    "options": [
+      "Hawk",
+      "Eagle",
+      "Falcon",
+      "Owl"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 96,
+    "level": 10,
+    "text": "How many strings does a standard violin have?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 97,
+    "level": 10,
+    "text": "What is the oldest university in the world?",
+    "options": [
+      "University of Bologna",
+      "University of Oxford",
+      "Al-Azhar University",
+      "University of Paris"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 98,
+    "level": 10,
+    "text": "What is the tallest waterfall in the world?",
+    "options": [
+      "Niagara Falls",
+      "Angel Falls",
+      "Victoria Falls",
+      "Iguazu Falls"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 99,
+    "level": 10,
+    "text": "What is the most visited museum in the world?",
+    "options": [
+      "Metropolitan Museum of Art",
+      "British Museum",
+      "Louvre",
+      "National Museum of Natural History"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 100,
+    "level": 10,
+    "text": "How many strings does a standard guitar have?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "correctAnswer": 2
+  }
+]
